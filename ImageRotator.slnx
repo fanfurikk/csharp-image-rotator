@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ImageRotator.App/ImageRotator.App.csproj" />
+  <Project Path="ImageRotator.Core/ImageRotator.Core.csproj" />
+  <Project Path="ImageRotator.Tests/ImageRotator.Tests.csproj" />
+</Solution>

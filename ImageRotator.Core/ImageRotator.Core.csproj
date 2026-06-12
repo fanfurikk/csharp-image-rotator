@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Подтягивает System.Drawing из Windows Desktop runtime без внешних NuGet-пакетов.
+         Сама библиотека НЕ использует типы WinForms — только System.Drawing,
+         поэтому пригодна для повторного использования в Console/WPF/WinForms и т.п. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ImageRotator.Core</RootNamespace>
+  </PropertyGroup>
+
+</Project>

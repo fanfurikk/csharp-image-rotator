@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>ImageRotator</AssemblyName>
+    <RootNamespace>ImageRotator</RootNamespace>
+    <!-- WFO1000 — подсказка по сериализации в дизайнере; элемент строится в коде, не в дизайнере. -->
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ImageRotator.Core\ImageRotator.Core.csproj" />
+  </ItemGroup>
+
+</Project>
